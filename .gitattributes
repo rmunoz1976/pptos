@@ -1,0 +1,12 @@
+# Archivos binarios: git los guarda tal cual, sin cambiar saltos de linea
+*.pdf  binary
+*.PDF  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ods  binary
+*.xls  binary
+*.xlsx binary
+*.doc  binary
+*.docx binary
+*.zip  binary
